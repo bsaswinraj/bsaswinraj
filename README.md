@@ -1,16 +1,25 @@
-## Hi there 👋
+# Hi, I'm Aswin Raj 👋
 
-<!--
-**bsaswinraj/bsaswinraj** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Full-Stack Developer focused on building practical web applications.
 
-Here are some ideas to get you started:
+## 👨‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm interested in software development and enjoy turning ideas
+into useful applications.
+
+- 🔭 Currently working on the project campulse
+- 🌱 Currently studying as second year cs student at college of engg perumon
+- 💡 Interested in transforming ideas into reality
+  
+
+## 🛠️ Tech Stack
+
+### Languages
+JavaScript · TypeScript · HTML · CSS , Python
+
+### Frameworks & Libraries
+React · Node.js
+
+### Tools
+Git · GitHub · VS Code
+
