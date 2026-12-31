@@ -66,6 +66,29 @@ flowchart LR
     style F fill:#0F172A,stroke:#0EA5E9,stroke-width:1.5px,color:#38BDF8
     style T fill:#0F172A,stroke:#38BDF8,stroke-width:1.5px,color:#38BDF8
 
+    ## ▸ Engineering Telemetry & Contribution Activity
+
+<div align="center">
+  <!-- Streak Stats -->
+  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=bsaswinraj&hide_border=true&background=0F172A&stroke=1E293B&ring=0EA5E9&fire=38BDF8&currStreakLabel=38BDF8&sideNums=E2E8F0&currStreakNum=FFFFFF&dates=94A3B8" alt="GitHub Streak" />
+</div>
+
+<br />
+
+<div align="center">
+  <!-- Overall GitHub Stats & Most Used Languages -->
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=bsaswinraj&show_icons=true&hide_border=true&bg_color=0F172A&title_color=38BDF8&icon_color=0EA5E9&text_color=E2E8F0" alt="GitHub Stats" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=bsaswinraj&layout=compact&langs_count=6&hide_border=true&bg_color=0F172A&title_color=38BDF8&text_color=E2E8F0" alt="Most Used Languages" />
+</div>
+
+<br />
+
+<div align="center">
+  <!-- Full-Width Contribution Graph (Reference Style) -->
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=bsaswinraj&bg_color=FFC0CB&color=1E293B&line=831843&point=831843&area=false&hide_border=true&custom_title=Aswin%20Raj's%20Contribution%20Graph" alt="Aswin Raj's Contribution Graph" />
+</div>
+
+
     style L1 fill:#1E293B,stroke:#38BDF8,stroke-width:1px,color:#F8FAFC
     style L2 fill:#1E293B,stroke:#38BDF8,stroke-width:1px,color:#F8FAFC
     style L3 fill:#1E293B,stroke:#38BDF8,stroke-width:1px,color:#F8FAFC
