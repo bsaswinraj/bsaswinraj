@@ -1,32 +1,32 @@
-&#x20;\<div align="center">
 
-\<!-- Header Banner -->
+<div align="center">
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0EA5E9&height=200&section=header&text=Aswin%20Raj&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%20Engineering%20%7C%20Full-Stack%20Development%20%7C%20B.Tech%20CSE%20%7C%20Year%202&descAlignY=58&descSize=15](https://capsule-render.vercel.app/api?type=waving\&color=0:0F172A,50:1E293B,100:0EA5E9\&height=200\&section=header\&text=Aswin%20Raj\&fontSize=52\&fontColor=FFFFFF\&animation=fadeIn\&fontAlignY=38\&desc=AI%20Engineering%20%7C%20Full-Stack%20Development%20%7C%20B.Tech%20CSE%20%7C%20Year%202\&descAlignY=58\&descSize=15)" width="100%" alt="Aswin Raj Header" />
+<!-- Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0EA5E9&height=200&section=header&text=Aswin%20Raj&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=AI%20Engineering%20%7C%20Full-Stack%20Development%20%7C%20B.Tech%20CSE%20%7C%20Year%202&descAlignY=58&descSize=15" width="100%" alt="Aswin Raj Header" />
 
-\<!-- Navigation -->
+<!-- Navigation Pills -->
+<p align="center">
+  <a href="https://bsaswinraj-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/LIVE%20PORTFOLIO-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://github.com/bsaswinraj?tab=repositories">
+    <img src="https://img.shields.io/badge/REPOSITORIES-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+  </a>
+  <a href="#-featured-projects">
+    <img src="https://img.shields.io/badge/FEATURED%20BUILDS-0F172A?style=for-the-badge&logo=rocket&logoColor=38BDF8" alt="Projects" />
+  </a>
+</p>
 
-\<p align="center">
-&#x20; \<a href="[https://bsaswinraj-portfolio.vercel.app/](https://bsaswinraj-portfolio.vercel.app/)">
-&#x20;   \<img src="[https://img.shields.io/badge/LIVE%20PORTFOLIO-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white](https://img.shields.io/badge/LIVE%20PORTFOLIO-0EA5E9?style=for-the-badge\&logo=vercel\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="[https://github.com/bsaswinraj?tab=repositories](https://github.com/bsaswinraj?tab=repositories)">
-&#x20;   \<img src="[https://img.shields.io/badge/REPOSITORIES-1E293B?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/REPOSITORIES-1E293B?style=for-the-badge\&logo=github\&logoColor=white)" />
-&#x20; \</a>
-&#x20; \<a href="#-featured-projects">
-&#x20;   \<img src="[https://img.shields.io/badge/FEATURED%20BUILDS-0F172A?style=for-the-badge&logo=rocket&logoColor=38BDF8](https://img.shields.io/badge/FEATURED%20BUILDS-0F172A?style=for-the-badge\&logo=rocket\&logoColor=38BDF8)" />
-&#x20; \</a>
-\</p>
+<p>
+  <code>College of Engineering Perumon · Kerala, India · KTU</code>
+</p>
 
-**Computer Science Student · Developer · Technology Enthusiast**
+<p><i>Building intelligent systems. Engineering meaningful solutions.</i></p>
 
-\<code>College of Engineering Perumon · Kerala, India · KTU\</code>
-
-*Building intelligent systems. Engineering meaningful solutions.*
-
-\</div>
+</div>
 
 ---
+
 
 ## 👨‍💻 About Me
 
