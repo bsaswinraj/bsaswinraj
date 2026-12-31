@@ -109,17 +109,27 @@ I'm a **2nd-year B.Tech Computer Science student** passionate about turning idea
 
 ## 📊 GitHub Activity
 
-\<div align="center">
 
-\<!-- Contribution Activity Graph -->
+<h2>📊 GitHub Activity</h2>
 
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=bsaswinraj&bg_color=0d1117&color=38bdf8&line=0ea5e9&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity](https://github-readme-activity-graph.vercel.app/graph?username=bsaswinraj\&bg_color=0d1117\&color=38bdf8\&line=0ea5e9\&point=ffffff\&area=true\&hide_border=true\&custom_title=Contribution%20Activity)" width="100%" alt="GitHub Contribution Graph" />
+<div align="center">
 
-\<!-- Streak Statistics -->
+  <img
+    src="https://github-readme-activity-graph.vercel.app/graph?username=bsaswinraj&bg_color=0d1117&color=38bdf8&line=0ea5e9&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity"
+    width="100%"
+    alt="GitHub Contribution Activity Graph"
+  />
 
-\<img src="[https://streak-stats.demolab.com?user=bsaswinraj&theme=tokyonight&hide_border=true&background=0D1117&ring=0EA5E9&fire=38BDF8&currStreakLabel=38BDF8](https://streak-stats.demolab.com?user=bsaswinraj\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=0EA5E9\&fire=38BDF8\&currStreakLabel=38BDF8)" width="75%" alt="GitHub Contribution Streak" />
+  <br/><br/>
 
-\</div>
+  <img
+    src="https://streak-stats.demolab.com?user=bsaswinraj&theme=tokyonight&hide_border=true&background=0D1117&ring=0EA5E9&fire=38BDF8&currStreakLabel=38BDF8"
+    width="75%"
+    alt="GitHub Contribution Streak"
+  />
+
+</div>
+
 
 ---
 
