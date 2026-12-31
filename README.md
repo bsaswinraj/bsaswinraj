@@ -83,7 +83,7 @@ I'm a **2nd-year B.Tech Computer Science student** passionate about turning idea
 
 ---
 
-## 🛠️ Tech Stack & Toolkit
+
 
 <h2>🛠️ Tech Stack & Toolkit</h2>
 
@@ -107,7 +107,7 @@ I'm a **2nd-year B.Tech Computer Science student** passionate about turning idea
 
 ---
 
-## 📊 GitHub Activity
+
 
 
 <h2>📊 GitHub Activity</h2>
