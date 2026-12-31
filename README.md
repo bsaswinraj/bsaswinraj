@@ -1,57 +1,42 @@
 <div align="center">
 
-# Aswin Raj
+<!-- Header Banner -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E293B,100:0EA5E9&height=200&section=header&text=Aswin%20Raj&fontSize=52&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI-Integrated%20Systems%20%7C%20B.Tech%20CS%20(Year%203)&descAlignY=58&descSize=16" width="100%" alt="Aswin Raj Header" />
 
-**Full-Stack Developer & Computer Science Undergraduate**  
-Building practical web applications, developer tooling, and engineering systems.
+<!-- Quick Navigation Pills -->
+<p align="center">
+  <a href="https://bsaswinraj-portfolio.vercel.app/">
+    <img src="https://img.shields.io/badge/LIVE%20PORTFOLIO-0EA5E9?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://github.com/bsaswinraj?tab=repositories">
+    <img src="https://img.shields.io/badge/REPOSITORIES-1E293B?style=for-the-badge&logo=github&logoColor=white" alt="Repositories" />
+  </a>
+  <a href="#-featured-projects">
+    <img src="https://img.shields.io/badge/FEATURED%20BUILDS-0F172A?style=for-the-badge&logo=rocket&logoColor=38BDF8" alt="Projects" />
+  </a>
+</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-bsaswinraj-181717?style=for-the-badge&logo=github)](https://github.com/bsaswinraj)
-[![Status](https://img.shields.io/badge/B.Tech%20CS-Year%203%20(KTU)-0A66C2?style=for-the-badge)](#academic-profile)
-
-</div>
-
----
-
-## 🧭 About Me
-
-I am **Aswin Raj**, a Computer Science undergraduate at **College of Engineering Perumon** (KTU), transitioning into my **third year of B.Tech**. My focus is full-stack web engineering—turning ambiguous product ideas into clean, maintainable, and usable software.
-
-* 🛠️ **Active Build:** Developing **Campulse**, a campus-focused web application.
-* 🎓 **Academic Track:** B.Tech in Computer Science & Engineering — Core CS fundamentals, systems, and applied software engineering.
-* 🎯 **Current Direction:** Strengthening backend architecture, TypeScript reliability, and internship/project readiness.
-
----
-
-## 🧰 Tech Stack
-
-| Category | Technologies | Symbols / Focus |
-| :--- | :--- | :--- |
-| **Languages** | `JavaScript` · `TypeScript` · `Python` · `HTML5` · `CSS3` | Typed interfaces, scripting, web markup |
-| **Frontend & Runtime** | `React` · `Node.js` | Component architecture, APIs & server logic |
-| **Tooling & Workflow** | `Git` · `GitHub` · `VS Code` | Version control, collaboration, local DX |
-
----
-
-## 🚀 Featured Focus
-
-* **Campulse** — Ongoing full-stack initiative centered on practical campus workflows. *(Link your repository and add a 1-line architecture summary once public/ready.)*
-* **Core CS & Problem Solving** — Active practice in data structures, algorithms, and digital systems alongside coursework.
-
----
-
-## 📊 GitHub Overview
-
-<div align="center">
-
-<!-- Replace USERNAME with bsaswinraj once you verify your preferred stats theme -->
-<img src="https://github-readme-stats.vercel.app/api?username=bsaswinraj&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" height="165" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=bsaswinraj&theme=tokyonight&hide_border=true" alt="GitHub Streak" height="165" />
+<!-- Core Positioning Line -->
+<p><code>College of Engineering Perumon · KTU (B.Tech CS) · Shipping Full-Stack &amp; AI Products</code></p>
 
 </div>
 
 ---
 
-## 📫 Connect
+## ▸ Engineering Workflow & Architecture
 
-* **Portfolio / Code:** [github.com/bsaswinraj](https://github.com/bsaswinraj)
-* **Open To:** Summer/winter software engineering internships, full-stack collaborations, and open-source contributions.
+```mermaid
+flowchart LR
+    A["💡 Problem & Spec<br/>(Requirements · UX)"] --> B["🧱 Architecture<br/>(Schema · API Contract)"]
+    B --> C["⚛️ Frontend<br/>(React · TypeScript)"]
+    B --> D["⚙️ Backend & AI<br/>(Node.js · Python)"]
+    C --> E["🔗 Integration<br/>(REST · State · Auth)"]
+    D --> E
+    E --> F["🚀 Deployment<br/>(Git · CI · Vercel)"]
+
+    style A fill:#0F172A,stroke:#38BDF8,stroke-width:1.5px,color:#F8FAFC
+    style B fill:#0F172A,stroke:#38BDF8,stroke-width:1.5px,color:#F8FAFC
+    style C fill:#1E293B,stroke:#0EA5E9,stroke-width:1.5px,color:#F8FAFC
+    style D fill:#1E293B,stroke:#0EA5E9,stroke-width:1.5px,color:#F8FAFC
+    style E fill:#0F172A,stroke:#38BDF8,stroke-width:1.5px,color:#F8FAFC
+    style F fill:#0284C7,stroke:#E0F2FE,stroke-width:1.5px,color:#FFFFFF
