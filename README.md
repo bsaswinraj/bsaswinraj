@@ -23,20 +23,41 @@
 
 ---
 
-## ▸ Engineering Workflow & Architecture
+## ▸ Tech Stack Architecture
 
 ```mermaid
 flowchart LR
-    A["💡 Problem & Spec<br/>(Requirements · UX)"] --> B["🧱 Architecture<br/>(Schema · API Contract)"]
-    B --> C["⚛️ Frontend<br/>(React · TypeScript)"]
-    B --> D["⚙️ Backend & AI<br/>(Node.js · Python)"]
-    C --> E["🔗 Integration<br/>(REST · State · Auth)"]
-    D --> E
-    E --> F["🚀 Deployment<br/>(Git · CI · Vercel)"]
+    subgraph L ["Languages"]
+        direction TB
+        L1["C · Systems & DSA"]
+        L2["Python · AI & Backend"]
+        L3["TypeScript · JavaScript"]
+        L4["HTML5 · CSS3"]
+    end
 
-    style A fill:#0F172A,stroke:#38BDF8,stroke-width:1.5px,color:#F8FAFC
-    style B fill:#0F172A,stroke:#38BDF8,stroke-width:1.5px,color:#F8FAFC
-    style C fill:#1E293B,stroke:#0EA5E9,stroke-width:1.5px,color:#F8FAFC
-    style D fill:#1E293B,stroke:#0EA5E9,stroke-width:1.5px,color:#F8FAFC
-    style E fill:#0F172A,stroke:#38BDF8,stroke-width:1.5px,color:#F8FAFC
-    style F fill:#0284C7,stroke:#E0F2FE,stroke-width:1.5px,color:#FFFFFF
+    subgraph F ["Frameworks & Runtime"]
+        direction TB
+        F1["React · UI Architecture"]
+        F2["Node.js · Server Runtime"]
+    end
+
+    subgraph T ["Tooling & Deployment"]
+        direction TB
+        T1["Git · GitHub"]
+        T2["VS Code · Vercel"]
+    end
+
+    L --> F --> T
+
+    style L fill:#0F172A,stroke:#38BDF8,stroke-width:1.5px,color:#38BDF8
+    style F fill:#0F172A,stroke:#0EA5E9,stroke-width:1.5px,color:#38BDF8
+    style T fill:#0F172A,stroke:#38BDF8,stroke-width:1.5px,color:#38BDF8
+
+    style L1 fill:#1E293B,stroke:#38BDF8,stroke-width:1px,color:#F8FAFC
+    style L2 fill:#1E293B,stroke:#38BDF8,stroke-width:1px,color:#F8FAFC
+    style L3 fill:#1E293B,stroke:#38BDF8,stroke-width:1px,color:#F8FAFC
+    style L4 fill:#1E293B,stroke:#38BDF8,stroke-width:1px,color:#F8FAFC
+    style F1 fill:#1E293B,stroke:#0EA5E9,stroke-width:1px,color:#F8FAFC
+    style F2 fill:#1E293B,stroke:#0EA5E9,stroke-width:1px,color:#F8FAFC
+    style T1 fill:#0284C7,stroke:#E0F2FE,stroke-width:1px,color:#FFFFFF
+    style T2 fill:#0284C7,stroke:#E0F2FE,stroke-width:1px,color:#FFFFFF
