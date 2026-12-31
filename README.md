@@ -23,6 +23,19 @@
 
 ---
 
+## ▸ About Me & Engineering Focus
+
+I am **Aswin Raj**, a second-year **B.Tech Computer Science & Engineering** student at **College of Engineering Perumon** (KTU). I focus on turning ambiguous product ideas into clean, scalable full-stack web applications and AI-integrated systems—bridging strong CS fundamentals in **C** and **Data Structures** with modern product engineering in **TypeScript**, **React**, **Node.js**, and **Python**.
+
+* 😄 **Core Interests:** Full-Stack Web Engineering · Generative AI & Prompting Systems · Developer Tooling · Systems & Algorithms
+* 🌱 **Currently Building:** Flagship platforms including **AUREX**, **CAMPULSE**, and **VAJRA AI**
+* 🎓 **Academic Track:** B.Tech CS (Year 3, KTU 2024 Scheme) — Data Structures, Digital Electronics, and Applied Software Engineering
+* 🤝 **Looking to Collaborate On:** Open-source full-stack apps, AI-assisted developer workflows, and campus-scale software products
+* 💼 **Open To:** Software engineering internships, freelance builds, and technical collaborations
+* ⚡ **Personal Site:** [bsaswinraj-portfolio.vercel.app](https://bsaswinraj-portfolio.vercel.app/)
+
+---
+
 ## ▸ Tech Stack Architecture
 
 ```mermaid
